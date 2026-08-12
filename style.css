@@ -98,6 +98,15 @@ a { color: inherit; text-decoration: none; }
 .panel--about p { color: var(--muted); font-size: clamp(0.86rem, 0.95vw, 0.96rem); }
 .panel--about strong { color: var(--text); font-weight: 500; }
 
+/* ---------- Activities ---------- */
+.panel--activity { display: flex; flex-direction: column; gap: 10px; }
+.activity { display: flex; flex-direction: column; gap: 8px; margin-top: 4px; }
+.activity__head { display: flex; align-items: center; gap: 10px; }
+.activity__head h3 { font-size: 0.98rem; }
+.activity p { color: var(--muted); font-size: clamp(0.82rem, 0.92vw, 0.9rem); }
+.activity:hover h3 { color: var(--accent-2); }
+.activity__link { color: var(--accent-2); white-space: nowrap; }
+
 /* ---------- Contact ---------- */
 .contact { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 16px; }
 .contact a {
