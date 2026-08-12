@@ -100,11 +100,12 @@ a { color: inherit; text-decoration: none; }
 
 /* ---------- Activities ---------- */
 .panel--activity { display: flex; flex-direction: column; gap: 10px; }
-.activity { display: flex; flex-direction: column; gap: 8px; margin-top: 4px; }
+.activity-list { list-style: none; display: flex; flex-direction: column; gap: 12px; margin-top: 4px; }
+.activity { display: flex; flex-direction: column; gap: 5px; }
 .activity__head { display: flex; align-items: center; gap: 10px; }
-.activity__head h3 { font-size: 0.98rem; }
-.activity p { color: var(--muted); font-size: clamp(0.82rem, 0.92vw, 0.9rem); }
-.activity:hover h3 { color: var(--accent-2); }
+.activity__head h3 { font-size: 0.95rem; }
+.activity p { color: var(--muted); font-size: clamp(0.8rem, 0.9vw, 0.88rem); }
+a.activity:hover h3 { color: var(--accent-2); }
 .activity__link { color: var(--accent-2); white-space: nowrap; }
 
 /* ---------- Contact ---------- */
